@@ -15,23 +15,32 @@ I build practical systems that turn backend, data, security and infrastructure c
 - Defensive cybersecurity, local telemetry and observability
 - Cloud fundamentals and sustainable technology
 
-## Featured engineering
+## Public engineering project
 
 ### [NGDP — Nordic Green Data Platform](https://github.com/enzodevn/ngdp-python)
 
 Norwegian electricity data platform with official-source ingestion, validated data pipelines, PostgreSQL, an authenticated FastAPI API, Docker, testing, CI and observability.
 
-### [Personal Sentinel](https://github.com/enzodevn/personal-sentinel)
+## Private engineering projects
+
+The following projects are currently maintained in private repositories.
+
+### Personal Sentinel
 
 Local, read-only Windows system observer for defensive cybersecurity learning. It collects system, process and network telemetry while maintaining clear privacy and safety boundaries.
 
-### [NEXUS](https://github.com/enzodevn/nexus)
+### NEXUS
 
 Personal technology laboratory and engineering portfolio for documenting and connecting backend, cloud, data, cybersecurity, observability and intelligent systems.
 
-### [HEVY Training Analytics](https://github.com/enzodevn/hevy-training-analytics)
+### HEVY Training Analytics
 
 Training data analytics project built with Python, SQLite, Streamlit and the HEVY API to explore data processing, analysis and engineering workflows.
+
+## Additional public projects
+
+- [Java Project Management](https://github.com/enzodevn/projeto-java) — desktop project management with Java Swing and MVC.
+- [Business Landing Page](https://github.com/enzodevn/landing-page-business) — responsive HTML and CSS project.
 
 ## Core toolkit
 
