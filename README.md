@@ -31,7 +31,7 @@ Local, read-only Windows system observer for defensive cybersecurity learning. I
 
 ### NEXUS
 
-Personal technology laboratory and engineering portfolio for documenting and connecting backend, cloud, data, cybersecurity, observability and intelligent systems.
+Personal technology laboratory and engineering portfolio for documenting and connecting backend, cloud, data, cybersecurity and observability.
 
 ### HEVY Training Analytics
 
@@ -48,8 +48,6 @@ Training data analytics project built with Python, SQLite, Streamlit and the HEV
 
 ## Engineering direction
 
-Backend Engineering → Cloud & Infrastructure → Data Engineering → Defensive Cybersecurity & Observability → Intelligent Systems
+Backend Engineering → Cloud & Infrastructure → Data Engineering → Defensive Cybersecurity & Observability
 
 I care about reliable software, explicit contracts, testable architecture, responsible security and systems with a clear real-world purpose—especially sustainable technology and energy infrastructure.
-
-> Building intelligent systems, one reliable layer at a time.
